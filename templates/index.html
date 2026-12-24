@@ -1,0 +1,408 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CRIPTON | Quantum Intelligence System</title>
+
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+
+<div class="particles" id="particles"></div>
+
+<!-- BACKGROUND QUANTUM GRID -->
+<div class="quantum-grid"></div>
+<div class="background-glow"></div>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+
+    <div class="brand">CRIPTON<span>.</span></div>
+    <div class="tagline">QUANTUM INTELLIGENCE SYSTEM</div>
+
+    <div class="nav-title">CONTROL SYSTEM</div>
+
+    <button class="nav active" onclick="showHome()">
+        ◈ &nbsp; Command Center
+    </button>
+
+    <button class="nav" onclick="showChat()">
+        ⬡ &nbsp; AI Intelligence
+    </button>
+
+    <button class="nav" onclick="comingSoon('Image Lab')">
+        ◉ &nbsp; Image Laboratory
+    </button>
+
+    <button class="nav" onclick="comingSoon('Video Lab')">
+        ▷ &nbsp; Video Laboratory
+    </button>
+
+    <button class="nav" onclick="comingSoon('Spam Scanner')">
+        ⛨ &nbsp; Cyber Security
+    </button>
+
+    <button class="nav" onclick="comingSoon('My Applications')">
+        ▦ &nbsp; PC Control
+    </button>
+
+    <div class="sidebar-bottom">
+        <div>
+            <span class="status-dot" id="statusDot"></span>
+            <span id="sidebarStatus">INITIALIZING</span>
+        </div>
+
+        <div class="version">CRIPTON SYSTEM v2.0</div>
+        <div class="version">LOCAL AI ARCHITECTURE</div>
+    </div>
+
+</aside>
+
+
+<!-- MAIN INTERFACE -->
+<main class="main">
+
+    <!-- TOP BAR -->
+    <header>
+
+        <div>
+            <div class="small-label">
+                QUANTUM COMPUTING INTERFACE
+            </div>
+
+            <h2 id="pageTitle">QUANTUM COMMAND CENTER</h2>
+        </div>
+
+        <div class="system-status">
+
+            <div class="connection">
+                <span class="status-dot" id="topStatusDot"></span>
+                <span id="statusText">CHECKING AI ENGINE...</span>
+            </div>
+
+            <div class="system-label">
+                SYSTEM: CRIPTON LOCAL
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- DASHBOARD -->
+    <section id="homePage">
+
+        <!-- INTRODUCTION -->
+        <div class="dashboard-intro">
+
+            <div>
+                <div class="small-label">WELCOME TO YOUR DIGITAL WORLD</div>
+
+                <h1>
+                    QUANTUM <span>INTELLIGENCE</span>
+                </h1>
+
+                <p>
+                    A unified environment for artificial intelligence,
+                    digital security and system control.
+                </p>
+            </div>
+
+            <div class="core-state">
+                <span class="core-light"></span>
+                CORE SYSTEM
+                <strong>STANDBY</strong>
+            </div>
+
+        </div>
+
+
+        <!-- QUANTUM PROCESSOR AREA -->
+        <div class="quantum-stage">
+
+            <div class="stage-label">
+                CENTRAL QUANTUM PROCESSING UNIT
+            </div>
+
+            <div class="quantum-processor">
+
+                <!-- OUTER ORBIT -->
+                <div class="orbit orbit-outer">
+                    <div class="orbit-node node-one"></div>
+                    <div class="orbit-node node-two"></div>
+                </div>
+
+                <!-- SECOND ORBIT -->
+                <div class="orbit orbit-middle">
+                    <div class="orbit-node node-three"></div>
+                    <div class="orbit-node node-four"></div>
+                </div>
+
+                <!-- INNER ORBIT -->
+                <div class="orbit orbit-inner"></div>
+
+                <!-- CENTRAL ENERGY STRUCTURE -->
+                <div class="processor-core">
+
+                    <div class="core-layer layer-one"></div>
+                    <div class="core-layer layer-two"></div>
+                    <div class="core-layer layer-three"></div>
+
+                    <div class="core-center">
+                        <span>Q</span>
+                    </div>
+
+                </div>
+
+                <!-- PROCESSOR LIGHTS -->
+                <div class="energy-particle particle-one"></div>
+                <div class="energy-particle particle-two"></div>
+                <div class="energy-particle particle-three"></div>
+                <div class="energy-particle particle-four"></div>
+
+            </div>
+
+            <div class="processor-name">
+                <h2>CRIPTON CORE</h2>
+                <p>LOCAL ARTIFICIAL INTELLIGENCE ENGINE</p>
+            </div>
+
+            <div class="processor-indicators">
+                <div>CORE <span>01</span></div>
+                <div>ENGINE <span>OLLAMA</span></div>
+                <div>MODEL <span>LLAMA 3.2</span></div>
+            </div>
+
+        </div>
+
+
+        <!-- MODULES -->
+        <div class="module-heading">
+
+            <div>
+                <div class="small-label">AVAILABLE SYSTEMS</div>
+                <h2>INTELLIGENCE MODULES</h2>
+            </div>
+
+            <span class="module-count">05 MODULES</span>
+
+        </div>
+
+
+        <div class="modules">
+
+            <!-- AI ASSISTANT -->
+            <button class="module module-ai" onclick="showChat()">
+
+                <div class="module-top">
+                    <span class="module-icon">◈</span>
+                    <span class="module-number">01</span>
+                </div>
+
+                <h3>AI INTELLIGENCE</h3>
+
+                <p>
+                    Communicate with your local AI brain
+                    powered by Ollama.
+                </p>
+
+                <div class="module-bottom">
+                    <span class="available">● AVAILABLE</span>
+                    <span class="module-arrow">↗</span>
+                </div>
+
+            </button>
+
+
+            <!-- IMAGE LAB -->
+            <button class="module" onclick="comingSoon('Image Lab')">
+
+                <div class="module-top">
+                    <span class="module-icon">◉</span>
+                    <span class="module-number">02</span>
+                </div>
+
+                <h3>IMAGE LAB</h3>
+
+                <p>
+                    Explore AI-powered image generation
+                    and creative visual processing.
+                </p>
+
+                <div class="module-bottom">
+                    <span class="planned">◌ IN DEVELOPMENT</span>
+                    <span class="module-arrow">↗</span>
+                </div>
+
+            </button>
+
+
+            <!-- VIDEO LAB -->
+            <button class="module" onclick="comingSoon('Video Lab')">
+
+                <div class="module-top">
+                    <span class="module-icon">▷</span>
+                    <span class="module-number">03</span>
+                </div>
+
+                <h3>VIDEO LAB</h3>
+
+                <p>
+                    Explore AI video creation and
+                    intelligent media processing.
+                </p>
+
+                <div class="module-bottom">
+                    <span class="planned">◌ IN DEVELOPMENT</span>
+                    <span class="module-arrow">↗</span>
+                </div>
+
+            </button>
+
+
+            <!-- SECURITY -->
+            <button class="module" onclick="comingSoon('Spam Scanner')">
+
+                <div class="module-top">
+                    <span class="module-icon">⬡</span>
+                    <span class="module-number">04</span>
+                </div>
+
+                <h3>CYBER SECURITY</h3>
+
+                <p>
+                    Analyse suspicious email and SMS
+                    messages for potential threats.
+                </p>
+
+                <div class="module-bottom">
+                    <span class="planned">◌ IN DEVELOPMENT</span>
+                    <span class="module-arrow">↗</span>
+                </div>
+
+            </button>
+
+
+            <!-- PC CONTROL -->
+            <button class="module" onclick="comingSoon('My Applications')">
+
+                <div class="module-top">
+                    <span class="module-icon">▦</span>
+                    <span class="module-number">05</span>
+                </div>
+
+                <h3>PC CONTROL</h3>
+
+                <p>
+                    Manage and launch applications
+                    using natural language commands.
+                </p>
+
+                <div class="module-bottom">
+                    <span class="planned">◌ IN DEVELOPMENT</span>
+                    <span class="module-arrow">↗</span>
+                </div>
+
+            </button>
+
+        </div>
+
+
+        <!-- LOWER SYSTEM INFORMATION -->
+        <div class="system-panel">
+
+            <div class="system-panel-heading">
+                <span>◈</span>
+                SYSTEM INFORMATION
+            </div>
+
+            <div class="system-information">
+
+                <div>
+                    <span>AI ENGINE</span>
+                    <strong>OLLAMA</strong>
+                </div>
+
+                <div>
+                    <span>AI MODEL</span>
+                    <strong>LLAMA 3.2 : 3B</strong>
+                </div>
+
+                <div>
+                    <span>PROCESSING MODE</span>
+                    <strong>LOCAL</strong>
+                </div>
+
+                <div>
+                    <span>NETWORK MODE</span>
+                    <strong>LOCALHOST</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- AI CHAT WORKSPACE -->
+    <section id="chatPage" class="chat-page" hidden>
+
+        <div class="chat-heading">
+
+            <div class="mini-orb"></div>
+
+            <div>
+                <h3>CRIPTON AI INTELLIGENCE</h3>
+                <p>Your private local AI workspace.</p>
+            </div>
+
+        </div>
+
+
+        <div id="messages" class="messages">
+
+            <div class="message ai">
+                <span class="sender">CRIPTON</span>
+                Hello! I am CRIPTON, your local AI assistant.
+                My intelligence engine is powered by Ollama.
+                How can I assist you today?
+            </div>
+
+        </div>
+
+
+        <div class="input-area">
+
+            <textarea
+                id="userInput"
+                placeholder="Communicate with CRIPTON..."
+                rows="1"
+            ></textarea>
+
+            <button id="sendBtn" onclick="sendMessage()">➤</button>
+
+        </div>
+
+        <p class="privacy-note">
+            LOCAL AI ENGINE · OLLAMA · LLAMA 3.2 3B
+        </p>
+
+    </section>
+
+</main>
+
+
+<!-- NOTIFICATION -->
+<div id="notice" class="notice"></div>
+
+
+<!-- JAVASCRIPT -->
+<script src="/static/js/script.js"></script>
+
+</body>
+</html>
